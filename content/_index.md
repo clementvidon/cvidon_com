@@ -1,3 +1,3 @@
 # Clément Vidon
 
-Engineer-artist-founder, still looking for the phrase that holds it all together.
+Ideas, systems and images.
