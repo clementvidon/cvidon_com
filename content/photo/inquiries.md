@@ -20,19 +20,9 @@ I work across portraits, lookbooks, reportage, and editorial series, from planni
 
 ## Open to commissions and collaborations
 
-- fashion editorial and lookbook
-- event and party reportage
-- portrait and press images
+- fashion editorial and [lookbook](/photo/blancbloom-aw25/)
+- [event](/photo/arty-house/) and [party](/photo/lowkey-party/) reportage
+- [portrait](/photo/maria/) and press images
 - brand and social content
-- lifestyle and documentary stories
-- architecture and interiors
-
-## Selected work
-
-- [Maria](/photo/maria/) — *portrait*
-- [AMU Home](/photo/amu-home/) — *interiors*
-- [Arty House](/photo/arty-house/) — *gallery event*
-- [Lowkey Party](/photo/lowkey-party/) — *nightlife*
-- [BlancBloom AW25](/photo/blancbloom-aw25/) — *lookbook*
-- [Palermo Weekend](/photo/palermo-weekend/) — *travel*
-- [Eléa and Gabriel](/photo/elea-and-gabriel/) — *wedding*
+- [lifestyle](/photo/palermo-weekend/) and [documentary](photo/elea-and-gabriel/) stories
+- architecture and [interiors](/photo/amu-home/)
